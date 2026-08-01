@@ -3,40 +3,199 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>HW-7</title>
+    <meta
+      name="description"
+      content="WebStudio - сучасні вебрішення для бізнесу"
+    />
+    <title>WebStudio | Студія</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:wght@700&family=Roboto:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
-    <div class="holder">
-      <h1>Title</h1>
-      <ul class="list">
-        <li>
-          <a href="#">link1</a>
-          <ul>
-            <li>
-              <a href="#">link2</a>
+  <body class="page">
+    <header class="site-header">
+      <div class="container site-header__container">
+        <a
+          class="site-logo"
+          href="index.html"
+          aria-label="WebStudio, головна сторінка"
+          ><span class="site-logo__accent">Web</span>Studio</a
+        >
+        <nav class="site-nav" aria-label="Головна навігація">
+          <a class="site-nav__link site-nav__link--current" href="index.html"
+            >Студія</a
+          >
+          <a class="site-nav__link" href="portfolio.html">Портфоліо</a>
+          <a class="site-nav__link" href="#contacts">Контакти</a>
+        </nav>
+        <div class="site-contacts" id="contacts">
+          <a class="site-contacts__link" href="mailto:info@webstudio.com"
+            >info@webstudio.com</a
+          >
+          <a class="site-contacts__link" href="tel:+380961111111"
+            >+38 096 111 11 11</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="hero-section">
+        <div class="container hero-section__content">
+          <h1 class="hero-section__title">
+            Ефективні рішення<br />для вашого бізнесу
+          </h1>
+          <a class="button hero-section__button" href="#services"
+            >Замовити послугу</a
+          >
+        </div>
+      </section>
+
+      <section
+        class="advantages-section section"
+        aria-labelledby="advantages-title"
+      >
+        <div class="container">
+          <h2 class="visually-hidden" id="advantages-title">Наші переваги</h2>
+          <ul class="advantages-list">
+            <li class="advantages-list__item">
+              <h3 class="advantages-list__title">Увага до деталей</h3>
+              <p class="advantages-list__text">
+                Ідейні міркування, а також початок повсякденної роботи з
+                формування позиції.
+              </p>
             </li>
-            <li>
-              <a href="#">link3</a>
+            <li class="advantages-list__item">
+              <h3 class="advantages-list__title">Пунктуальність</h3>
+              <p class="advantages-list__text">
+                Завдання з організації, особливо ж консультація з широким
+                активом.
+              </p>
+            </li>
+            <li class="advantages-list__item">
+              <h3 class="advantages-list__title">Планування</h3>
+              <p class="advantages-list__text">
+                Так само консультація з широким активом значною мірою зумовлює.
+              </p>
+            </li>
+            <li class="advantages-list__item">
+              <h3 class="advantages-list__title">Сучасні технології</h3>
+              <p class="advantages-list__text">
+                Значимість цих проблем настільки очевидна, що реалізація
+                планових завдань.
+              </p>
             </li>
           </ul>
-        </li>
-        <li>
-          <a href="https://www.youtube.com/">link4</a>
-        </li>
-        <li>
-          <a href="https://validator.w3.org/">link5</a>
-        </li>
-        <li>
-          <a href="#">link6</a>
-        </li>
-      </ul>
-      <p>
-        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolore,
-        accusamus.
-      </p>
-      <h1>Title</h1>
-      <p>Lorem ipsum dolor sit amet.</p>
-    </div>
+        </div>
+      </section>
+
+      <section
+        class="services-section section"
+        id="services"
+        aria-labelledby="services-title"
+      >
+        <div class="container">
+          <h2 class="section-title" id="services-title">Чим ми займаємося</h2>
+          <ul class="services-list">
+            <li class="services-list__item">
+              <img
+                class="services-list__image"
+                src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=900&q=85"
+                alt="Дизайнер працює над макетом"
+              />
+              <h3 class="services-list__label">Десктопні додатки</h3>
+            </li>
+            <li class="services-list__item">
+              <img
+                class="services-list__image"
+                src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=900&q=85"
+                alt="Мобільний інтерфейс на смартфоні"
+              />
+              <h3 class="services-list__label">Мобільні додатки</h3>
+            </li>
+            <li class="services-list__item">
+              <img
+                class="services-list__image"
+                src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=900&q=85"
+                alt="Розробка вебсайту на ноутбуці"
+              />
+              <h3 class="services-list__label">Дизайнерські рішення</h3>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="team-section section" aria-labelledby="team-title">
+        <div class="container">
+          <h2 class="section-title" id="team-title">Наша команда</h2>
+          <ul class="team-list">
+            <li class="team-card">
+              <img
+                class="team-card__image"
+                src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=700&q=85"
+                alt="Ірина Коваль"
+              />
+              <div class="team-card__body">
+                <h3 class="team-card__name">Ірина Коваль</h3>
+                <p class="team-card__role">Product Designer</p>
+              </div>
+            </li>
+            <li class="team-card">
+              <img
+                class="team-card__image"
+                src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=85"
+                alt="Олександр Шевченко"
+              />
+              <div class="team-card__body">
+                <h3 class="team-card__name">Олександр Шевченко</h3>
+                <p class="team-card__role">Frontend Developer</p>
+              </div>
+            </li>
+            <li class="team-card">
+              <img
+                class="team-card__image"
+                src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=700&q=85"
+                alt="Микола Ткаченко"
+              />
+              <div class="team-card__body">
+                <h3 class="team-card__name">Микола Ткаченко</h3>
+                <p class="team-card__role">Marketing</p>
+              </div>
+            </li>
+            <li class="team-card">
+              <img
+                class="team-card__image"
+                src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=700&q=85"
+                alt="Анна Гончар"
+              />
+              <div class="team-card__body">
+                <h3 class="team-card__name">Анна Гончар</h3>
+                <p class="team-card__role">UI Designer</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__container">
+        <a class="site-logo site-logo--footer" href="index.html"
+          ><span class="site-logo__accent">Web</span>Studio</a
+        >
+        <address class="site-footer__address">
+          <p class="site-footer__text">м. Київ, пр-т Лесі Українки, 26</p>
+          <a class="site-footer__link" href="mailto:info@webstudio.com"
+            >info@webstudio.com</a
+          ><a class="site-footer__link" href="tel:+380961111111"
+            >+38 096 111 11 11</a
+          >
+        </address>
+      </div>
+    </footer>
   </body>
 </html>
